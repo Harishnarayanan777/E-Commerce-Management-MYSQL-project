@@ -1,0 +1,3 @@
+1.The objective of this eCommerce Data Management System project is to develop and implement efficient SQL-based solutions to manage, analyze, and automate critical business operations within an online retail platform.
+2.This includes customer loyalty tracking, sales classification, advanced reporting using pivoting techniques, data aggregation, and optimized stock and order management. 
+3.The project also integrates stored procedures and database triggers to ensure seamless data integrity, real-time updates, and business logic automation.
